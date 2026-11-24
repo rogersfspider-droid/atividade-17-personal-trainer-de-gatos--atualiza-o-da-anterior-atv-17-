@@ -127,6 +127,7 @@ a{
 .menu-link:hover{
     background-color: #F7BB59;
     transform: translateY(-5px);
+
 }
 
 .menu-link{
@@ -141,6 +142,7 @@ a{
  border-radius: 5px;
 
  text-decoration: none;
+ transition: 0.3s;
 }
 
 .secao{

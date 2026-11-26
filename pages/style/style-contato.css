@@ -1,0 +1,66 @@
+.formulario{
+    padding: 25px;
+
+    background-color: #F7BB59;
+
+    border: 1px solid black;
+}
+
+.formulario fieldset{
+    margin-bottom: 20px;
+    padding: 20px;
+
+    border: 1px solid #BA610D;
+    border-radius: 6px;
+}
+
+.formulario legend{
+    padding: 0 8px;
+
+    color: black;
+
+    font-weight: bold;
+
+}
+
+.campo-formulario{
+    margin-bottom: 16px;
+}
+
+.campo-formulario label{
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-weight: bold;
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea{
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+}
+
+.campo-formulario input[type="color"]{
+    width: 80px;
+    height: 45px;
+}
+
+.campo-formulario input[type="range"]{
+    width: 250px;
+}
+
+.acoes-formulario button{
+    padding: 10px 18px;
+    
+    background-color: white;
+    color: black;
+
+    border: 0;
+    border-radius: 5px;
+}

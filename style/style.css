@@ -1,8 +1,8 @@
-*{
+* {
     box-sizing: border-box;
 }
 
-body{
+body {
     margin: 0;
 
     background-color: #FF9D00;
@@ -13,43 +13,45 @@ body{
     line-height: 1.6;
 }
 
-h1,h2,h3{
+h1,
+h2,
+h3 {
     color: whitesmoke;
 }
 
-h1{
+h1 {
     font-size: 38px;
     margin-bottom: 10px;
     text-shadow: -1px 1px #000,
-    -2px 2px #000;
+        -2px 2px #000;
 }
 
-h2{
+h2 {
     font-size: 26px;
     text-shadow: -1px 1px #000,
-    -2px 2px #000;
+        -2px 2px #000;
 }
 
-h3{
+h3 {
     font-size: 20px;
     text-shadow: -1px 1px #000,
-    -2px 2px #000;
-    
+        -2px 2px #000;
+
 }
 
-a{
+a {
     color: black;
     text-decoration: none;
 }
 
-.container{
+.container {
     width: 90%;
     max-width: 1000px;
     margin: 0 auto;
 }
 
-.cabecalho{
-   background-image:url(../img.jpg/logotipo.png);
+.cabecalho {
+    background-image: url(../img.jpg/logotipo.png);
     background-size: auto 100%;
     background-position: auto;
     background-repeat: no-repeat;
@@ -59,97 +61,97 @@ a{
     color: white;
     padding-top: 90px;
     padding-bottom: 50px;
-    
+
 }
 
-.cabecalho h1{
+.cabecalho h1 {
     color: white;
 }
 
-.card{
+.card {
     width: 100%;
-   
+
     border-collapse: collapse;
-    background-color:#BA610D;
+    background-color: #BA610D;
     border-radius: 9px;
     border-color: black;
- }
+}
 
 
-.card caption{
- margin-bottom: 10px;
+.card caption {
+    margin-bottom: 10px;
 
     font-weight: bold;
     text-align: left;
-   
+
 }
 
 .card th,
-.card td{
+.card td {
     padding: 12px;
 
-     border: 4px  solid  #000;
+    border: 4px solid #000;
 
-   
 
-     text-align: left;
 
-     
+    text-align: left;
+
+
 }
 
-.card thead{
-    background-color:#fff;
-   
+.card thead {
+    background-color: #fff;
+
 }
 
-.card{
-    background-color:#fff;
+.card {
+    background-color: #fff;
     box-shadow: -1px 1px #000,
-    -2px 2px #000;
-    
+        -2px 2px #000;
+
 }
 
 
-.menu-lista{
+.menu-lista {
     margin: 20px 0 0;
     padding: 0;
 
     list-style: none;
 }
 
-.menu-lista li{
+.menu-lista li {
     display: inline;
 
-    margin-right: 8px ;
+    margin-right: 8px;
     margin-bottom: 8px;
 }
 
-.menu-link:hover{
+.menu-link:hover {
     background-color: #F7BB59;
     transform: translateY(-5px);
 
 }
 
-.menu-link{
- display: inline-block;
+.menu-link {
+    display: inline-block;
 
- padding: 8px 12px;
+    padding: 8px 12px;
 
- background-color: #fff;
- color: black;
+    background-color: #fff;
+    color: black;
 
- border: 1px solid #000;
- border-radius: 5px;
+    border: 1px solid #000;
+    border-radius: 5px;
 
- text-decoration: none;
- transition: 0.3s;
+    text-decoration: none;
+    transition: 0.3s;
 }
 
-.secao{
+.secao {
     padding: 72px;
 }
 
-.titulo-secao{
+.titulo-secao {
     margin-bottom: 32px;
     padding-left: 12px;
 
@@ -158,7 +160,7 @@ a{
 }
 
 
-.tmenor-secao{
+.tmenor-secao {
     margin-bottom: 32px;
     padding-left: 12px;
 
@@ -168,29 +170,29 @@ a{
 
 
 
-.rodape{
+.rodape {
     display: flex;
     justify-content: space-between;
     padding: 20px 30px;
     margin: 0 30px 20px;
-    background-color:#BA610D ;
+    background-color: #BA610D;
     color: white;
     border-radius: 20px;
     font-size: 14px;
 }
 
-.rodape p{
+.rodape p {
     margin: 0;
 }
 
 
 
 
-#Exemplo{
-   display: block;
+#Exemplo {
+    display: block;
     width: 500px;
-   margin-left: auto;
-   margin-right: auto;
-    height:500px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 500px;
     border-color: 8px;
 }

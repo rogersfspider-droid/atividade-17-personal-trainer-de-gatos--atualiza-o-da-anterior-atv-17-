@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CatFit | Ínicio</title>
-   
-     
-   
+
+
+
     <link rel="stylesheet" href="../style/style.css">
     <link rel="stylesheet" href="./style/style-contato.css">
 </head>
@@ -15,14 +15,14 @@
 <body>
     <header class="cabecalho">
         <div class="container">
-            
-           
-            <nav class="menu-principal" >
+
+
+            <nav class="menu-principal">
                 <ul class="menu-lista">
-                <li><a class="menu-link" href="../index.html">Ínicio</a></li>
-                <li><a class="menu-link"  href="./sobre-nos.html">Sobre nós</a></li>
-                <li><a class="menu-link" href="./sessoes-e-servico.html">Sessões e serviço</a></li>                          
-                <li><a class="menu-link" href="contato.html">Contato</a></li>
+                    <li><a class="menu-link" href="../index.html">Ínicio</a></li>
+                    <li><a class="menu-link" href="./sobre-nos.html">Sobre nós</a></li>
+                    <li><a class="menu-link" href="./sessoes-e-servico.html">Sessões e serviço</a></li>
+                    <li><a class="menu-link" href="contato.html">Contato</a></li>
                 </ul>
             </nav>
         </div>
@@ -31,66 +31,64 @@
     <main>
         <section class="secao">
             <div class="container">
-                <h2 class="titulo-secao" >Caso se interessou sobre o que fazemos se cadastre! </h2>
+                <h2 class="titulo-secao">Caso se interessou sobre o que fazemos se cadastre! </h2>
                 <div class="grade-cards">
                     <article class="card">
-                       <form class="formulario" action="#"  method="post">
-                        <fieldset>
-                           <legend>Preencha abaixo</legend>
+                        <form class="formulario" action="#" method="post">
+                            <fieldset>
+                                <legend>Preencha abaixo</legend>
 
-                           <div class="campo-formulario">
-                            <label for="nome">Nome completo</label>
-                            <input type="text"
-                            id="nome"
-                            name="nome"
-                            placeholder="Digite seu nome Completo"
-                            minlength="3"
-                            maxlength="80"
-                            required>
-                           </div>
-                           <div class="campo-formulario">
-                            <label for="email">E-mail:</label>
-                            <input type= "email"
-                            id="email"
-                            name="email"
-                            placeholder="email@exemplo.com.br"
-                            required>
-                           </div>
-                           <div class="campo-formulario">
-                        <label for="telefone">Telefone:</label>
-                        <input type="tel"
-                        id="telefone"
-                        name="telefone">
-                    </div>
-                        </fieldset>
-                        <fieldset>
-                            <legend>Informações básicas sobre o gato</legend>
+                                <div class="campo-formulario">
+                                    <label for="nome">Nome completo</label>
+                                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome Completo"
+                                        minlength="3" maxlength="80" required>
+                                </div>
+                                <div class="campo-formulario">
+                                    <label for="email">E-mail:</label>
+                                    <input type="email" id="email" name="email" placeholder="email@exemplo.com.br"
+                                        required>
+                                </div>
+                                <div class="campo-formulario">
+                                    <label for="telefone">Telefone:</label>
+                                    <input type="tel" id="telefone" name="telefone">
+                                </div>
+                            </fieldset>
+                            <fieldset>
+                                <legend>Informações básicas sobre o gato</legend>
 
-                            <div class="campo-formulario">
-                        <label for="mensagem">Escreva sobre o seu gato:</label>
-                        <textarea
-                        id="mensagem"
-                        name="mensagem"
-                        rows="9"
-                        minlength="10"
-                        maxlength="2000"
-                        placeholder="Escreva aqui..."
-                        required
-                        >
+                                <div class="campo-formulario">
+                                    <label for="mensagem">Escreva sobre o seu gato:</label>
+                                    <textarea id="mensagem" name="mensagem" rows="9" minlength="10" maxlength="2000"
+                                        placeholder="Escreva aqui..." required>
                         </textarea>
-                        </fieldset>
-                        <div class="acoes-formulario">
-                            <button type="submit">Enviar</button>
-                            <button type="reset">Limpar</button>
-                        </div>
-                       </form>
+                            </fieldset>
+                            <div class="acoes-formulario">
+                                <button type="submit">Enviar</button>
+                                <button type="reset">Limpar</button>
+                            </div>
+                        </form>
                     </article>
 
                     <br>
-                    <h3 class="tmenor-secao"></h3>
+                    <h3 class="tmenor-secao">Localização de uns dos nossos centros!</h3>
                     <article class="card">
-                        
-                       
+                        <div class="maps">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23600.25991800644!2d-47.595962196220825!3d-23.64878671120611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c58e8080f9f00b%3A0x5d2ceb3a9ec96ffa!2sSalto%20de%20Pirapora%20-%20SP%2C%2018160-000!5e0!3m2!1spt-BR!2sbr!4v1795698648209!5m2!1spt-BR!2sbr"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+
+
+                    </article>
+                    <article class="card">
+                        <p>
+                            Caso tenha interesse nós oferecemos panfletos com as Informações dos
+                            nossos serviços e planos! Como esse exemplo digitalizado:
+
+
+                        </p>
+                        <img id="panfleto" src="../img.jpg/panfleto.png" alt="panfleto Exemplo">
                     </article>
                 </div>
             </div>
@@ -98,12 +96,6 @@
         </section>
 
         <section class="secao">
-
-
-
-
-
-
 
         </section>
     </main>
